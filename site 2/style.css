@@ -1,0 +1,136 @@
+html,body{
+    font-size: 12px;
+    font-family: lato, sans-serif;
+    color: #000000;
+    
+}
+
+
+.wrepper {
+    min-width: 100%;
+    width: 100%;
+    overflow: hidden;
+   
+    
+
+}
+.container{
+    max-width: 1260px;
+    padding:0 15px;
+    margin: 0 auto;
+
+
+}
+.button{
+   
+    display: inline-block;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 40px;
+    padding: 0 40px;
+    color: #ffffff;
+    border-radius: 20px;
+    background: linear-gradient(45deg,#e45c01,#ff7a18);
+    transition: 0.3s;
+}
+
+
+.button:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.header{
+    font-weight: 700;
+    margin-top: 50px;
+}
+    
+
+
+.header_top-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_logo{
+   margin-right: 60px; 
+}
+
+.header_nav{
+    margin-right: auto;
+}
+
+.header_nav-list{
+    display: flex;
+}
+
+.header_nav-item{
+    margin-right: 40px;
+}
+
+/* Адаптация для маленького экрана */
+@media (max-width: 955px){
+    .header_nav-list{
+        display: none;
+    }
+}
+.header_nav-item:last-child{
+    margin-right: 0;
+
+   
+}
+.header_btn-box{
+    display: flex;
+    align-items: center;
+}
+.header_top-btn{
+    margin-right:  36px; ;
+}
+.header_nav-link{
+    line-height: 1.6; 
+    transition: 0.3s;   
+}
+.header_nav-link:hover{
+    color:#e45c01 ;
+    transition: 0.3s;
+    
+}
+ul {
+    list-style: none;
+   
+}
+.header_user-nav{
+    transition: 0.3s;
+}
+.header_user-nav:hover{
+    transition: 0.3s;
+    color:#e45c01
+}
+a {
+    text-decoration: none;
+}
+.header_user-btn{
+    transition: 0.3s;
+}
+.header_user-btn:hover{
+     transition: 0.3s;
+    color:#e45c01
+}
+.header_row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(32, 5, 5, 0.3);
+} 
+.header_row-item span {
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 100%;
+
+}
